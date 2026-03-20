@@ -1,0 +1,82 @@
+.cabecalho{
+  margin-bottom: 10px;     
+  height: auto;       
+  background-color: #c0c0c0; 
+  border-radius: 15px;
+  padding: 10px;               
+  box-sizing: border-box;
+}
+
+.resumo{   
+  margin-bottom: 10px;   
+  height: auto;       
+  background-color: #c0c0c0; 
+  border-radius: 15px;
+  padding: 10px;               
+  box-sizing: border-box;
+}
+
+.educacao{
+  margin-bottom: 10px;     
+  height: auto;       
+  background-color: #c0c0c0; 
+  border-radius: 15px;
+  padding: 10px;               
+  box-sizing: border-box;
+}
+
+.tecnicas{
+  margin-bottom: 10px;     
+  height: auto;       
+  background-color: #c0c0c0; 
+  border-radius: 15px;
+  padding: 10px;               
+  box-sizing: border-box;
+}
+
+.container{
+  margin: 0;  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.curriculo{
+  width: fit-content;    
+  height: auto;       
+  background-color: #f4f4f4; 
+  border-radius: 15px;
+  border: 2px solid #333; 
+  padding: 20px;               
+  box-sizing: border-box;
+}
+
+a{
+    color: rgb(18, 116, 116);
+    text-decoration: none;
+}
+
+a:hover{
+    color: rgb(25, 3, 224);
+}
+
+.titulo-cabecalho{
+    border-bottom: 1px solid #000000
+}
+
+.titulo-resumo{
+    border-bottom: 1px solid #000000
+}
+
+.titulo-educacao{
+    border-bottom: 1px solid #000000
+}
+
+.titulo-tecnicas{
+    border-bottom: 1px solid #000000
+}
+
+.perfil{
+    height: 150px;
+    border-radius: 15px;
+}
